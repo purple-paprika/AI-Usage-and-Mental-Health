@@ -4,6 +4,7 @@ This project uses Python and Jupyter Notebook to explore realistic behavioural a
 
 ## Overview
 The use of Artificial Intelligence in the academic world has sparked a debate between academics, parents and students. On the one hand, we are witnessing the rise of a generation of tech savvy, proactive young adults that can blend AI tools in their workflow to prepare assignments and do further research. On the other hand, long exposure to screen time and relying on a lack of initiative to solve problems with their own skills, could increase anxiety levels and be linked to burnout. However, there are other factors to consider such as anxiety about career uncertainty, burn out and pressure due to other actors.
+
 This synthetic data set contains 15,000 student records engineered to simulate realistic behavioural and psychological patterns observed in modern higher-education environments. Subjects used generative AI tools such as ChatGPT, Claude, Gemini, and Copilot to learn, complete assignments, prepare for placements, and develop professional skills.
 The aim of this analysis was to simulate EDA of a statistical structure and showcasing how to describe behavioural relationships.
 
