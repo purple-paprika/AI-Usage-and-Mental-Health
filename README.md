@@ -1,4 +1,4 @@
-# AI-Usage-and-Mental-Health
+# AI Usage in higher-education and Wellbeing
 EDA of a statistical structure showcasing how to describe behavioural relationship with AI usage. 
 This project uses Python and Jupyter Notebook to explore realistic behavioural and psychological patterns observed in modern higher-education environments.
 
