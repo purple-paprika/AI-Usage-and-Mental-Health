@@ -81,8 +81,5 @@ In conclusion, AI dependency appears more closely associated with AI-specific be
 - **Pandas** – data loading and manipulation
 - **NumPy** – numerical operations
 - **Matplotlib & Seaborn** – data visualization
-- **SciPy** – statistical tests (t-test)
-- **Scikit-learn** – linear regression
-- **Statsmodels** – time-series seasonal decomposition
 - **Jupyter Notebook** – interactive analysis and documentation
 ---
