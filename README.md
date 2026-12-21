@@ -53,7 +53,7 @@ The aim of this analysis was to simulate EDA of a statistical structure and show
 | seeks_career_counseling            
 | overall_career_readiness_score        
 
-The dataset This dataset explores the intersection of:
+This dataset explores the intersection of:
 - AI adoption behavior
 - academic productivity
 - placement anxiety
